@@ -22,5 +22,5 @@ make hi3798mv200_linux_defconfig
 
 ## Compile
 ```shell
-make
+make uImage
 ```
